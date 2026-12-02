@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1061,
+  "structure": "umbrella",
+  "slug": "perthhomeloanbroker-107",
+  "project": "home-loan-brokers-perth-local-options-compared-322d7a28efd05e1d",
+  "parent_t1_ref": "perthhomeloanbroker-153",
+  "node_role": "feeder",
+  "money_target": "perthhomeloanbroker.com.au",
+  "primary_kw": "home loan brokers perth local options compared",
+  "intended_url": "http://home-loan-brokers-perth-local-options-compared-322d7a28efd05e1d.s3-website-ap-southeast-2.amazonaws.com/index.html",
+  "tier": "T2",
+  "writeback_nonce": "0be8b8864c47c943",
+  "links": [
+    {
+      "target_url": "https://sitesau.github.io/perthhomeloanbroker-153/",
+      "anchor": "home loan brokers perth red flags",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "exact"
+    }
+  ]
+}
